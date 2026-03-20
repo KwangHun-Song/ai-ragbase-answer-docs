@@ -1,0 +1,52 @@
+# Claude CLI
+.claude/
+.omc/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+.nyc_output/
+htmlcov/
+.coverage
+
+# Test artifacts
+frontend/playwright-report/
+frontend/test-results/
+.pytest_cache/
+
+# Sync runtime files
+sync.log
+logs/
+data/
+backups/
